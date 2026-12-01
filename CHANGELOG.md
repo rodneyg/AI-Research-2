@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Raised the model selector and spacing slider minimum heights to 44 pixels for easier touch use. [#16](https://github.com/rodneyg/AI-Research-2/pull/16)
 - Fixed the Vercel build configuration so the hosted demo builds with its study data and deploys successfully.
 
 - Made the Boundary Meter a labeled group so assistive technology identifies the replay result as one section. [#12](https://github.com/rodneyg/AI-Research-2/pull/12)
