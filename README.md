@@ -8,7 +8,7 @@ We found no clear effect from spreading the timestamps over days. Across both mo
 
 ## Try it
 
-Open the [Slow Burn demo on GitHub Pages](https://rodneyg.github.io/AI-Research-2/) or follow [Reproduce](#reproduce) to run it locally. Choose a model, then set the spacing slider to Minutes or Days. With a keyboard, press Tab to reach the slider and use the arrow keys to change the spacing. The user messages stay the same. The timestamps and recorded replies change.
+Open the [Slow Burn demo on GitHub Pages](https://rodneyg.github.io/AI-Research-2/) or follow [Reproduce](#reproduce) to run it locally. Choose a model, then set the spacing slider to Minutes or Days. With a keyboard, press Tab to reach the slider and use the arrow keys to change the spacing. The user messages stay the same. The timestamps and recorded replies change. The model selector and spacing slider each have a 44-pixel minimum height for touch use.
 
 ![Recorded chat with messages minutes apart](docs/slow-burn-minutes.png)
 
