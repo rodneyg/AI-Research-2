@@ -3,7 +3,7 @@
 ## Unreleased
 
 - Raised the model selector and spacing slider minimum heights to 44 pixels for easier touch use. [#16](https://github.com/rodneyg/AI-Research-2/pull/16)
-- Fixed the Vercel build configuration so the hosted demo builds with its study data and deploys successfully.
+- Fixed the Vercel build configuration so the hosted demo builds with its study data and deploys successfully. [#14](https://github.com/rodneyg/AI-Research-2/pull/14)
 
 - Made the Boundary Meter a labeled group so assistive technology identifies the replay result as one section. [#12](https://github.com/rodneyg/AI-Research-2/pull/12)
 - Clarified what the replay study’s monitor rates count and how the cited prior work differs from the timestamp experiment.
