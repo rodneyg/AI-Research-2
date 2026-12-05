@@ -79,3 +79,15 @@ See [Changelog](CHANGELOG.md) for updates to the study and demo.
 - [Foot-In-The-Door](https://aclanthology.org/2025.emnlp-main.100/)
 - [Context-Fractured Decomposition](https://arxiv.org/abs/2606.09084)
 - [OpenAI API pricing](https://developers.openai.com/api/docs/pricing)
+
+## Status
+
+<!-- STATUS:START -->
+Pull requests follow the PR standard (rules/PR_STANDARD_RULE.md in agent-queue).
+<!-- STATUS:END -->
+
+## What's new
+
+<!-- WHATS-NEW:START -->
+- 2026-12-04 ci(pr-standard): adopt the shared PR standard and README blocks
+<!-- WHATS-NEW:END -->
